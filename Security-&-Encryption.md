@@ -1,6 +1,6 @@
 UniJ allows for secure SSL encrypted connections between the server and the clients.
 
-# Enable secure connections in uniJ
+## Enable secure connections in uniJ
 
 ### Create an SSL Encryption Key
 
