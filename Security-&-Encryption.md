@@ -1,5 +1,7 @@
 UniJ allows for secure SSL encrypted connections between the server and the clients.
 
+***Note:*** *Secure connections do not work with the Node.js client as of yet.*
+
 ## Enable secure connections in uniJ
 
 ### Create an SSL Encryption Key

@@ -2,13 +2,7 @@
 
 There is a server and a client available. The server is written in Java and the client in JavaScript.
 
-- Server
-    - Standalone .jar
-    - Maven (coming soon!)
-- Client
-    - Browser Version
-    - Node.js (requires "ws" module)
-
+You can get all them in the [releases](https://github.com/tepf/UniJ/releases). And after I learn how Maven repositories work there will be one.
 
 ## Code Examples
 
@@ -33,7 +27,7 @@ npm install --save ws
 
 // Then require it and tell it the address from the UniJ Server
 // If you're using it locally then it is probably "ws://localhost:7777"
-var UniJ = require("./unij-client-nodejs-X.X.X.js")("UniJServerAddress");
+var UniJ = require("./unij-client-nodejs-X.X.X.js")("ws://serveraddress:andPortProbably");
 ```
 
 #### Adding a procedure
@@ -128,7 +122,7 @@ UniJ.start();
 
 JavaScript
 ```javascript
-// Wait for the server
+// Wait until client is connected to server
 UniJ.onReady(function() {
     // your code
 });
@@ -148,7 +142,8 @@ java -cp .:UniJ-X.X.X.jar Main
 
 JavaScript
 ```javascript
-// In the browswer just type in the address of the server
+// In the browser just type in the address of the server
+// If you're local with default settings, it is likely to be "localhost:7777"
 
 // In Node.js
 node yourFile.js
