@@ -108,7 +108,7 @@ UniJ.setHostName("localhost");
 JavaScript
 ```javascript
 // So the server can then talk to you specifically
-// Has to happen after UniJ.onReady() because the server will overwrite your name
+// Has to happen after the client connected to the server (i.e. inside UniJ.onReady())
 UniJ.setClientName("name");
 ```
 
